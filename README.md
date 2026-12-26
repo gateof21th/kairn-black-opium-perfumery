@@ -29,4 +29,6 @@ python3 -P -s main.py            # writes /output/entry.txt
 python3 -P -s main.py out.txt    # or pass a path for local testing
 ```
 
-No dependencies, no network; the output is deterministic.
+No dependencies, no network; the output is deterministic. Before writing,
+`main.py` self-checks the 1–1000 character gate, that the ingredient grams
+sum to the 30.0 g batch, and that coffee outweighs vanilla 3:2.
